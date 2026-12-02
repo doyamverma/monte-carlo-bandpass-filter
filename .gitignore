@@ -1,0 +1,8 @@
+*.raw
+*.log
+*.net
+*.op.raw
+__pycache__/
+.vs/
+*.pyc
+*.db
